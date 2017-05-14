@@ -7,3 +7,6 @@ To do:
 * test to find proper calibration (angle to steps conversion)
 * brake line control
 * add maneuvers (setpoint arrays)
+
+Dependencies for compiling:
+libconfig8-dev
