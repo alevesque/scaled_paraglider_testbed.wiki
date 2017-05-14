@@ -5,4 +5,5 @@ To do:
 * closed-loop control
     - find PID constants
 * test to find proper calibration (angle to steps conversion)
-* visualize movement?
+* brake line control
+* add maneuvers (setpoint arrays)
